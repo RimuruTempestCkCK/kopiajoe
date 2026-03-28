@@ -1,0 +1,11 @@
+<widget id="com.kopiajoe.app" version="1.0.0" xmlns="http://www.w3.org/ns/widgets" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <name>KopiaJoe</name>
+    <description>KopiaJoe App</description>
+    <author email="you@example.com" href="http://kopiajoe.test/">KopiAjoe</author>
+    <content src="index.html" />
+    <allow-navigation href="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <preference name="Fullscreen" value="true" />
+    <preference name="Orientation" value="portrait" />
+</widget>
